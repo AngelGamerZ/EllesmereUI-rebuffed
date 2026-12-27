@@ -2,7 +2,7 @@
 
 # EllesmereUI for Frostmourne Rebuffed
 
-**The Retail EllesmereUI, backported to WoW 3.3.5a.**
+**The Retail EllesmereUI, backported to Whitemane Frostmourne Rebuffed**
 
 ![WoW 3.3.5a](https://img.shields.io/badge/WoW-3.3.5a-blue)
 ![Based on EllesmereUI 10.1.3](https://img.shields.io/badge/EllesmereUI-10.1.3-0cd29f)
